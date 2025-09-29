@@ -3,28 +3,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Check</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://necolas.github.io/normalize.css/8.0.1/normalize.css">
+    <link rel="stylesheet" href="styles/index.css">
+    <title>Form Practice</title>
 </head>
 <body>
 
-    <svg width="240" height="240" viewbox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg"> 
-        <circle cx="110" cy="110" r="100" stroke-width="15" fill="white" stroke="green"/>
-        <polyline points="75,110 100,150 150,70" stroke="green" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>  
-    </svg>
+    <h1><img src="/images/imac-svgrepo-com.svg" alt="" width="30px">Welcome <img src="/images/pencil-svgrepo-com.svg" alt="" width="30px"></h1>
 
-<!--     <div><p>Test</p></div> -->
+    <section class="form_container">
 
-<!--     <svg width="240" height="240" viewbox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="110" cy="110" r="100R" stroke-width="15" fill="red" stroke="red"/>
-    </svg> -->
+        <div class="form_card">
 
+            <h2>Register</h2>
 
-    <svg width="240" height="240" viewbox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg"> 
-        <circle cx="110" cy="110" r="100" stroke-width="15" fill="red" stroke="red"/>
-        <!-- <polyline points="90,150 150,70" stroke="white" stroke-width="20"/> -->
-        <line x1="65" y1="65" x2="155" y2="155" stroke="white" stroke-width="20"/>
-        <line x1="65" y1="155" x2="155" y2="65" stroke="white" stroke-width="20"/>   
-    </svg>
+            <p>Register your account.</p>
 
+            <form action="/pages/action.html" method="get" class="form">
+
+                <label for="fName">First Name:</label>
+                <input type="text" name="fName" id="fName" placeholder="Enter your first name" required maxlength="20">
+
+                <label for="lName">Last Name:</label>
+                <input type="text" name="lName" id="lName" placeholder="Enter your last name" required maxlength="20">
+
+                <label for="email">Email</label>
+                <input type="email" placeholder="Enter your email" required maxlength="20" id="email">
+
+                <label for="pWord">Password</label>
+                <input type="password" placeholder="Enter your password" required maxlength="20" minlength="6" id="pWord">
+
+                <input type="submit" name="Register" id="register" class="submit">
+
+            </form>
+
+        </div>
+
+        <div class="form_card">
+
+            <h2>Login</h2>
+
+            <p>If you already have an account.</p>
+
+            <form action="/pages/action.html" method="get" class="form">
+
+                <label for="loginEmail">Email</label>
+                <input type="text" id="loginEmail" placeholder="Enter your email" required autofocus>
+
+                <label for="pWord login">Password</label>
+                <input type="password" placeholder="Enter your password" required id="pWord login">
+
+                <input type="submit" name="submit" id="login" class="submit">
+
+            </form>
+
+        </div>
+
+    </section>
+    
 </body>
 </html>
