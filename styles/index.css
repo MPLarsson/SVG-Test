@@ -76,3 +76,16 @@ label:hover {
     cursor: pointer;
     transform: scale(1.05);
 }
+
+@keyframes myAnimation {
+  0%   {color: red;}
+  25%  {color: yellow;}
+  50%  {color: blue;}
+  100% {color: green;}
+}
+
+.welcome{
+    animation-name: myAnimation;
+    animation-duration: 6s;
+}
+
